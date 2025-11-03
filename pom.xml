@@ -55,6 +55,10 @@
             <id>spigotmc-repo</id>
             <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
         </repository>
+        <repository>
+            <id>feather-repo</id>
+            <url>https://repo.feathermc.net/artifactory/maven-releases</url>
+        </repository>
     </repositories>
 
     <dependencies>
@@ -62,6 +66,12 @@
             <groupId>org.spigotmc</groupId>
             <artifactId>spigot-api</artifactId>
             <version>1.21-R0.1-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>net.digitalingot.feather-server-api</groupId>
+            <artifactId>api</artifactId>
+            <version>0.0.5</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

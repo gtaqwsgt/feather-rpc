@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="feather-rpc:jar">
+    <output-path>$USER_HOME$/paper/plugins</output-path>
+    <root id="archive" name="feather-rpc.jar">
+      <element id="module-output" name="feather-rpc" />
+    </root>
+  </artifact>
+</component>
