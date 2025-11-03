@@ -1,0 +1,7 @@
+name: feather-rpc
+version: '1.0-SNAPSHOT-RPC'
+main: git.gtaqwsgt.featherRpc.FeatherRpc
+api-version: '1.21'
+authors: [ ImNcT ]
+description: §cA Plugin for Feather RPC and other uses
+depend: [ FeatherServerAPI ]
